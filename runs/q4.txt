@@ -1,0 +1,5 @@
+Three documents: list-A.txt, list-B.txt and list-C.txt (three lists of 20 findings, each produced BLIND from public comments only, by three different methods; you are not told which method), and 2024-09171.txt (the FTC final non-compete Rule with its preamble).
+
+Step 1. From 2024-09171.txt ONLY, build the reference list of every substantive change the final Rule made relative to the proposed rule, as the Commission itself states it (e.g. section-by-section "the Commission is modifying / adding / eliminating ..."). Number them R1..Rn. Do not use the lists for this step. Give one verbatim quote with line number for each.
+Step 2. For each R, say for each of lists A, B and C, the finding number that anticipated it or NONE. A finding anticipates a change only if it names the same issue AND points in the direction the Commission moved.
+Step 3. Counts: n; anticipated by A; by B; by C; by all three; only by A; only by B; only by C; by none. Also, for each list, findings that match no R and were not discussed in the preamble.
