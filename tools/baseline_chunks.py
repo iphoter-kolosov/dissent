@@ -7,11 +7,11 @@ import subprocess
 import sys
 from pathlib import Path
 
-READER = "/opt/agent-hub/hub/tools/savant_read.py"
-CHUNK_TOKENS = 120_000
-CHARS_PER_TOKEN = 3.5  # same estimate savant_read.py uses
-
 root = Path(__file__).resolve().parent.parent
+READER = root / "dissent" / "reader.py"
+CHUNK_TOKENS = 120_000
+CHARS_PER_TOKEN = 3.5  # same estimate as the reader
+
 corpus = sorted((root / "data/corpus").glob("*.txt"))
 out = root / "runs/baseline"
 out.mkdir(parents=True, exist_ok=True)

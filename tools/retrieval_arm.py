@@ -12,7 +12,7 @@ from itertools import islice
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-READER = "/opt/agent-hub/hub/tools/savant_read.py"
+READER = ROOT / "dissent" / "reader.py"
 TOKEN_BUDGET = 120_000
 CHARS_PER_TOKEN = 3.5
 PASSAGE_WORDS = 400
@@ -168,7 +168,7 @@ def main(argv: list[str] | None = None, *, root: Path = ROOT) -> None:
         if not selected:
             raise SystemExit("No passages selected")
         subprocess.run(
-            ["python3", READER, question, *files, "--max-token", str(TOKEN_BUDGET + 20_000),
+            ["python3", READER, question, *files, "--max-tokens", str(TOKEN_BUDGET + 20_000),
              "--out", "runs/retrieval-out"],
             cwd=root, check=True,
         )

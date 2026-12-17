@@ -60,7 +60,15 @@ python3 -m unittest -v tests.test_fetch tests.test_build_corpus
 
 ### Read and grade
 
-The model runs require a SubQ key and the external `savant_read.py` reader. The runner is not bundled. [The chunk script](tools/baseline_chunks.py) and [retrieval script](tools/retrieval_arm.py) specify its installation path. Reruns write to `runs/` and can replace saved results.
+The [bundled Savant reader](dissent/reader.py) checks the `SUBQ_API_KEY` environment variable first. If it is unset or empty, the reader looks for `SUBQ_API_KEY=...` in the current directory’s `./.env` file. Git ignores this file.
+
+Without `--out`, the reader creates a new directory under `runs/savant-read/`. The benchmark scripts specify output directories under `runs/`, so reruns can replace saved results.
+
+To check input packing and the token estimate without a key or an API call, run
+
+```sh
+python3 dissent/reader.py "$(cat runs/q4.txt)" runs/compare-abc/*.txt --max-tokens 600000 --dry
+```
 
 For A, pass the contents of `runs/q1.txt` and all text files listed in `data/corpus/manifest.json` to the reader in one call with `--out runs/savant-q1`. For B, run the chunk and merge steps together.
 
