@@ -1,0 +1,429 @@
+[
+  {
+    "claim": "F1a Legal authority: the rule would be the FTC's first broad UMC rule and first assertion of power to preempt state law",
+    "quote": "methods of competition in over five decades. It marks the first time the FTC has ever attempted",
+    "line": 27,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21034.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F1b Legal authority: the major-questions doctrine could bar the rule",
+    "quote": "is a major question, then the major-questions doctrine means that the FTC",
+    "line": 17,
+    "path": "runs/retrieval/passages/FTC-2023-0007-10450.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F1c Legal authority: Section 6(g) does not mention non-competes",
+    "quote": "This broad language does not mention or allude to non-compete agreements.",
+    "line": 13,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20895.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F2a Nonprofit exemption: nonprofit hospitals would get a different rule",
+    "quote": "The Proposed Rule's non-application to these nonprofit institutions would enhance",
+    "line": 74,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20292.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F2b Nonprofit exemption: commenters say the proposal would not reach nonprofits",
+    "quote": "many lawyers have stated that the FTC proposal would not apply to nonprofit organizations.",
+    "line": 2,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20663.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F2c Nonprofit exemption: physicians urge inclusion of nonprofit employers",
+    "quote": "enforcement of the rule banning noncompete clauses with non-profit employers. In 2022, fifty-eight percent of hospitals in America were non-profits.",
+    "line": 43,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20981.txt",
+    "status": "not_found"
+  },
+  {
+    "claim": "F2d Nonprofit exemption: scholar urges narrow interpretation",
+    "quote": "formal tax status distinctions not guide the Commission’s policy in this or other areas. I explain why",
+    "line": 22,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20910.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F3a Franchise coverage: franchisor groups oppose extending the ban",
+    "quote": "exclude application to non-compete clauses in agreements between franchisors and franchisees.",
+    "line": 82,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21003.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F3b Franchise coverage: franchisee advocates say post-term clauses burden former franchisees",
+    "quote": "franchise industry provides more than sufficient justification for extending the applicability of the proposed",
+    "line": 13,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21057.txt",
+    "status": "fuzzy"
+  },
+  {
+    "claim": "F3c Franchise coverage: NASAA recommends a categorical ban on post-term franchise non-competes",
+    "quote": "that franchisor/franchisee post-term non-compete clauses be categorically banned as an unfair",
+    "line": 125,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20982.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F3d Franchise coverage: a franchisee asks the FTC to ban post-contract franchise non-competes",
+    "quote": "I ask that the FTC ban post-contract, non-compete clauses in Franchise Agreements, for franchisee owners, as",
+    "line": 94,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20922.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F4a Functional test: the de facto definition lacks clarity",
+    "quote": "description of de facto noncompete clauses that leaves businesses without the clarity needed to",
+    "line": 24,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20906.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F4b Functional test: no limiting principle for de facto findings",
+    "quote": "be found beyond the two examples it proposes, but offers no limiting principle beyond that. This",
+    "line": 4,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21078.txt",
+    "status": "moved",
+    "cited_line": 5
+  },
+  {
+    "claim": "F4c Functional test: only two examples may make the list exhaustive",
+    "quote": "proposed rule only provides two examples of de facto non-competes. One of those examples –",
+    "line": 12,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21051.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F4d Functional test: advocates ask for more de facto examples",
+    "quote": "non-competes, therefore, should thus add additional examples of de facto non-competes.",
+    "line": 73,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20873.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F5a Retroactivity: rescission invalidates existing contracts",
+    "quote": "retroactively invalidate pre-existing non-compete agreements, upsetting the substantial",
+    "line": 20,
+    "path": "runs/retrieval/passages/FTC-2023-0007-16268.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F5b Retroactivity: restrictions should be prospective only",
+    "quote": "restrictions on the use of non-competes should only apply to agreements entered into, or",
+    "line": 23,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20856.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F5c Retroactivity: no mechanism to recoup consideration",
+    "quote": "Proposed Rule fails to address whether and how an employer would be able to recoup",
+    "line": 4,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20900.txt",
+    "status": "moved",
+    "cited_line": 5
+  },
+  {
+    "claim": "F5d Retroactivity: unanswered question about return of consideration",
+    "quote": "what is supposed to happen to the consideration if the FTC retroactively bans the agreement?",
+    "line": 40,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20857.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F6a Sale-of-business threshold: selling shareholders should be categorically excluded",
+    "quote": "Should the Commission propose a final rule, noncompete clauses with the selling shareholders of a business",
+    "line": 58,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21042.txt",
+    "status": "fuzzy"
+  },
+  {
+    "claim": "F6b Sale-of-business threshold: 25 percent is arbitrary and both under- and overinclusive",
+    "quote": "the worker has to be a “substantial” owner or partner. “Substantial” means that the worker has to",
+    "line": 21,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21078.txt",
+    "status": "moved",
+    "cited_line": 22
+  },
+  {
+    "claim": "F6c Sale-of-business threshold: minimum ownership percentage is not justified",
+    "quote": "certain minimum ownership percentage. The Proposed Rule fails to account for the commercial",
+    "line": 25,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20996.txt",
+    "status": "moved",
+    "cited_line": 24
+  },
+  {
+    "claim": "F6d Sale-of-business exception can be evaded by a paper sale",
+    "quote": "What is missing from the Section 910.3 exemption is a requirement that the sale be an arm’s length",
+    "line": 158,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21057.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F7a Senior-executive exception: some employers urge an exemption",
+    "quote": "Ashford urges the FTC to permit non-competes entered into with senior executives.",
+    "line": 11,
+    "path": "runs/retrieval/passages/FTC-2023-0007-10522.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F7b Senior-executive exception: consumer advocates oppose an exemption",
+    "quote": "An exception to the non-competes ban for senior executives would harm consumers and will undermine",
+    "line": 14,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21029.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F7c Senior-executive exception: an employer group calls a ban on executives absurd",
+    "quote": "Banning Non-Competes for Senior Executives is Patently Absurd",
+    "line": 4,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20857.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F7d Senior-executive exception: definition remains unresolved",
+    "quote": "The NPRM declines to define “senior executive” and instead seeks comment on an appropriate",
+    "line": 89,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21042.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F8a Physician non-competes: AMA says finalizing as is would be premature",
+    "quote": "For considerations consistent with its prior FTC correspondence, the AMA believes that finalizing the",
+    "line": 57,
+    "path": "runs/retrieval/passages/FTC-2023-0007-19446.txt",
+    "status": "moved",
+    "cited_line": 58
+  },
+  {
+    "claim": "F8b Physician non-competes: they can harm patient care",
+    "quote": "Second, non-compete clauses directly harm patient care. Onerous non-compete clauses prevent physicians",
+    "line": 8,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21020.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F8c Physician non-competes: independent practices may need them",
+    "quote": "will not remain competitive unless they can utilize reasonable non-competes, a belief that may be",
+    "line": 62,
+    "path": "runs/retrieval/passages/FTC-2023-0007-19446.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F8d Physician non-competes: some physicians say any healthcare carveout should protect independent practices",
+    "quote": "if a carveout in the FTC proposal is created in healthcare, it should be for independent practices, not for &lsquo;not for profit&rsquo; healthcare systems",
+    "line": 2,
+    "path": "runs/retrieval/passages/FTC-2023-0007-19938.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F9a Preemption: reverse preemption for states adopting the uniform act",
+    "quote": "If the final rule were to provide that state law would not be preempted in states that faithfully",
+    "line": 23,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20940.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F9b Preemption: a federal standard cannot produce complete uniformity unless it fully preempts",
+    "quote": "standard,52 it could never achieve complete uniformity or certainty, as the Commission’s",
+    "line": 53,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21073.txt",
+    "status": "moved",
+    "cited_line": 54
+  },
+  {
+    "claim": "F9c Preemption: insurance agencies say the rule would improperly preempt state law",
+    "quote": "Ban Would Improperly Preempt State Law",
+    "line": 32,
+    "path": "runs/retrieval/passages/FTC-2023-0007-9970.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F9d Preemption: construction contractor group wants stronger federal preemption",
+    "quote": "preemption is not preferable, so that any more stringent state rules judged relative to the eventual",
+    "line": 55,
+    "path": "runs/retrieval/passages/FTC-2023-0007-18218.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F10a TRAPs: the reasonably-related-cost caveat may leave harmful TRAPs lawful",
+    "quote": "costs the employer incurred for training the worker.” We urge the FTC to broaden the current",
+    "line": 27,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21051.txt",
+    "status": "not_found"
+  },
+  {
+    "claim": "F10b TRAPs: a staffing-agency TRAP could survive the test",
+    "quote": "This TRAP would likely survive the proposed rule’s test because the staffing agency,",
+    "line": 63,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20873.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F10c TRAPs: the definition should focus on mobility restraint, not cost relation",
+    "quote": "It suggests that as long as the repayment amount is &quot;reasonably related&quot; to the actual costs, the TRAP would be OK.",
+    "line": 7,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21114.txt",
+    "status": "moved",
+    "cited_line": 10
+  },
+  {
+    "claim": "F11a Independent contractors: worker advocates say they should be covered",
+    "quote": "apply with equal force to agreements involving independent contractors.",
+    "line": 14,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20862.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F11b Independent contractors: employer-side comment urges exclusion",
+    "quote": "Recommendation: We recommend that independent contractors not be covered by the proposed rule.",
+    "line": 29,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20866.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F11c Independent contractors: construction contractors want at least equal treatment",
+    "quote": "agreements at appropriate pay and employment category levels also apply at least equally as with",
+    "line": 10,
+    "path": "runs/retrieval/passages/FTC-2023-0007-18218.txt",
+    "status": "moved",
+    "cited_line": 11
+  },
+  {
+    "claim": "F12a NDA safe harbor: unclear same-field test may make NDAs de facto non-competes",
+    "quote": "guidelines, this test creates profound uncertainty and risk that an NDA may be deemed a",
+    "line": 31,
+    "path": "runs/retrieval/passages/FTC-2023-0007-19431.txt",
+    "status": "moved",
+    "cited_line": 30
+  },
+  {
+    "claim": "F12b NDA safe harbor: trade-secret NDAs should be expressly permitted",
+    "quote": "Recommendation: We recommend adding language clarifying that an agreement prohibiting disclosure of",
+    "line": 9,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20866.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F12c NDA safe harbor: IP owners ask for adequate evidence before a final rule",
+    "quote": "but it respectfully suggests that the Commission take adequate evidence and provide a",
+    "line": 7,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21085.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F12d NDA safe harbor: broad functional test may amplify trade-secret theft",
+    "quote": "noncompete clauses, which will as currently stated amplify the already significant threat of trade",
+    "line": 31,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20906.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F13a Garden leave: no carve-out for agreed garden leave",
+    "quote": "the Proposed Rule does not include any carve-outs for individuals who agree to garden leave and instead",
+    "line": 31,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21055.txt",
+    "status": "moved",
+    "cited_line": 32
+  },
+  {
+    "claim": "F13b Advance notice/retention: should be clarified as not non-competes",
+    "quote": "Under the Proposed Rule, advance notice provisions and retention agreements should not",
+    "line": 16,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20285.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F13c Garden leave: financial firm asks for explicit carve-out",
+    "quote": "unfair to workers, Advisor Group urges the Commission to explicitly carve out this type of garden",
+    "line": 9,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20996.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F14a Former-worker notice: readily available is undefined",
+    "quote": "in determining whether a former worker’s contact information is “readily available,” though,",
+    "line": 23,
+    "path": "runs/retrieval/passages/FTC-2023-0007-9970.txt",
+    "status": "moved",
+    "cited_line": 24
+  },
+  {
+    "claim": "F14b Former-worker notice: rule limits notice to readily available contact information",
+    "quote": "employer has the worker’s contact information readily available. The Commission",
+    "line": 62,
+    "path": "runs/retrieval/passages/FTC-2023-0007-0001.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F15a Compliance costs: cost estimates may be far too low",
+    "quote": "will “be substantial heterogeneity in the costs for individual firms,” 70 overemphasis on this",
+    "line": 38,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20906.txt",
+    "status": "moved",
+    "cited_line": 37
+  },
+  {
+    "claim": "F15b Compliance costs: transition time should allow renegotiation",
+    "quote": "employers and employees ample time to renegotiate the terms of their arrangement. At a",
+    "line": 28,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20856.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F15c Compliance costs: rescission adds unlawful and costly burdens",
+    "quote": "In addition to being unlawful, the Proposed Rule’s rescission requirements will",
+    "line": 39,
+    "path": "runs/retrieval/passages/FTC-2023-0007-16268.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F16a Franchise employees: management-level franchise employees should remain covered",
+    "quote": "and further, we urge that non-competes remain permissible as applied to franchise employees of",
+    "line": 24,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21056.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F16b Franchise employees: management-level employee retention is affected",
+    "quote": "negatively impact franchisors and franchisees in terms of our ability to train and retain management-level employees",
+    "line": 10,
+    "path": "runs/retrieval/passages/FTC-2023-0007-20843.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F17a Catch-22: franchise agreements may require franchisees to obtain employee non-competes",
+    "quote": "obtain non-competition agreements from their own employees, who are “workers” covered by the",
+    "line": 166,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21057.txt",
+    "status": "moved",
+    "cited_line": 167
+  },
+  {
+    "claim": "F17b Catch-22: rescission would force franchisees to breach franchise agreements",
+    "quote": "Requiring franchisees to rescind employee non-compete clauses mandated by their franchise",
+    "line": 169,
+    "path": "runs/retrieval/passages/FTC-2023-0007-21057.txt",
+    "status": "moved",
+    "cited_line": 170
+  },
+  {
+    "claim": "F18a Model notice: should explain conversion to NDA or trade-secret policy",
+    "quote": "include a legend on the permissibility of conversion of the rescinded non-compete agreement to a",
+    "line": 47,
+    "path": "runs/retrieval/passages/FTC-2023-0007-18218.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "F18b Model notice: employers need to replace rescinded non-competes with non-solicits",
+    "quote": "rescinded non-compete language with a 12- or 18-month NSA for a limited period (for instance,",
+    "line": 16,
+    "path": "runs/retrieval/passages/FTC-2023-0007-9970.txt",
+    "status": "verified"
+  }
+]

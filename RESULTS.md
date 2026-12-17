@@ -39,3 +39,19 @@ Six changes were anticipated by neither (`runs/compare-ab-out/report.md`).
 - The merge step itself needed a long context: 32 chunk answers, 183k tokens.
 
 Files: `runs/savant-q1` (A), `runs/baseline` (B), `runs/compare-ab-out` (grading), questions `runs/q1.txt`, `runs/q3.txt`.
+
+## Three-way grading (adds retrieval)
+
+C · retrieval: BM25 over ~400-word passages, 160 passages from 85 of 801 comments, 120k-token budget, one Savant call
+(129k tokens, 5 min, 59 findings, quotes verified 93%, top 20 graded). The three lists were graded together as anonymous
+A/B/C. This grader's reference list from the final rule has 17 changes.
+
+| | A · whole | B · chunks | C · retrieval |
+|---|---|---|---|
+| Final-rule changes anticipated (of 17) | 7 | 10 | 4 |
+| Only this method | 1 | 4 | 1 |
+| Findings that hit nothing and were not discussed | 0 | 0 | 0 |
+
+Five changes were anticipated by none. The order B ≥ A > C holds in both gradings. The grader's own reference list moved
+from 20 to 17 changes between runs, so single-digit gaps are within grading noise. The gap to retrieval is not:
+reading **all** comments, whole or in chunks, finds what a top-k sample misses.
