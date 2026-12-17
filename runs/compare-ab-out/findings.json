@@ -1,0 +1,143 @@
+[
+  {
+    "claim": "R1: Eliminates rescission and instead bars enforcement of existing noncompetes against workers other than senior executives after the effective date; removes 'maintain'.",
+    "quote": "a non-compete applies to all noncompetes, but affects only enforcement",
+    "line": 14013,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R2: Existing noncompetes with senior executives remain in force while those with other workers are not enforceable after the effective date.",
+    "quote": "decides to allow existing non-competes",
+    "line": 15947,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R3: Adopts a senior-executive definition using both an earnings test ($151,164) and a job-duties/policy-making test.",
+    "quote": "both an earnings test and a job duties",
+    "line": 14496,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 14497
+  },
+  {
+    "claim": "R4: Defines non-compete clause using 'term or condition of employment' including workplace policy, written or oral, instead of only contractual term.",
+    "quote": "workplace policy, whether written or",
+    "line": 6156,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R5: Adds 'penalizes' and 'functions to prevent' to the definition and eliminates the separate de facto paragraph.",
+    "quote": "‘‘penalizes’’ a worker for, or ‘‘functions",
+    "line": 5159,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R6: Limits the non-compete definition to work in the United States or operating a business in the United States.",
+    "quote": "seeking or accepting work in the U.S. or",
+    "line": 5933,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R7: Revises the definition to focus on 'employment that includes the term or condition' and work beginning after its conclusion, covering third-party/staffing hiring.",
+    "quote": "that includes the term or condition.’’",
+    "line": 6261,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R8: Revises the worker definition (current and former workers, regardless of entity that hired them or title/status; keeps independent contractors; franchisee exclusion remains).",
+    "quote": "‘‘worker’’ in three ways to clarify that",
+    "line": 6695,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R9: Removes the proposed definition of 'employer' and defines 'employment' as 'work for a person'.",
+    "quote": "‘‘employment’’ as ‘‘work for a person’’",
+    "line": 4410,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R10: Adds a separate definition of 'person' limited to legal entities within the Commission’s jurisdiction.",
+    "quote": "Commission’s jurisdiction, including",
+    "line": 6345,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R11: Eliminates the 25% ownership threshold from the sale-of-business exception.",
+    "quote": "§ 910.3(a) so that it no longer includes",
+    "line": 22039,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R12: Requires the sale-of-business exception to be pursuant to a bona fide sale.",
+    "quote": "must be entered into pursuant to a bona",
+    "line": 22052,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R13: Adds §910.3(b) exception for causes of action accrued before the effective date.",
+    "quote": "rule does not apply if a cause of action",
+    "line": 22234,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R14: Adds §910.3(c) good-faith exception, moved from the proposed representation provision.",
+    "quote": "not an unfair method of competition to",
+    "line": 22730,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R15: Modifies preemption to preserve state authority/private rights and state laws that restrict noncompetes without conflict, even if narrower.",
+    "quote": "has modified the final rule’s preemption",
+    "line": 25642,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R16: Adds a severability clause, §910.5.",
+    "quote": "rule includes a severability clause",
+    "line": 230,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R17: Shortens the compliance period from 180 days to 120 days.",
+    "quote": "the final rule is required from 180 days",
+    "line": 26160,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R18: Adopts a uniform 120-day effective date.",
+    "quote": "The Commission also adopts a 120day effective date. The Commission",
+    "line": 26439,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R19: Requires notice by the effective date rather than 45 days after the compliance/rescission date.",
+    "quote": "compliance date, the final rule requires",
+    "line": 21525,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "R20: Revises notice form/model: removes 'individualized communication', allows paper/mail/email/text, shorter model language, optional other languages, exception if no contact information.",
+    "quote": "by email, as well as paper notice by",
+    "line": 21617,
+    "path": "runs/compare-ab/2024-09171.txt",
+    "status": "verified"
+  }
+]

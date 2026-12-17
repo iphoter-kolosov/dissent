@@ -1,0 +1,18 @@
+{
+  "files": [
+    "runs/baseline/merge/chunk-answers.txt"
+  ],
+  "tokens": 182589,
+  "seconds": 672.9,
+  "usage": {
+    "prompt_tokens": 156207,
+    "completion_tokens": 45976,
+    "total_tokens": 202183,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 39315
+    }
+  }
+}

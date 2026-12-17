@@ -1,0 +1,145 @@
+[
+  {
+    "claim": "FINDING 1: CHANGED. The Commission retained the rule's basis in FTC Act sections 5 and 6(g), rejecting major-questions and nondelegation challenges, and added a severability clause so the remainder survives invalidation of a provision or application.",
+    "quote": "authority under sections 5 and 6(g) of",
+    "line": 956,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 2: CHANGED. The proposed rescission requirement for existing noncompetes was eliminated; for non-senior executives the final rule instead bars enforcement after the effective date and requires notice by the effective date (not 45 days after rescission), without express repayment or clawback rules.",
+    "quote": "a rescission requirement. As a result,",
+    "line": 13992,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 3: CHANGED. The separate de facto prong was folded into one definition using 'prohibits,' 'penalizes,' and 'functions to prevent'; NDAs, TRAPs, and non-solicits are no longer categorically covered, and the definition is limited to work in the U.S.",
+    "quote": "This prong of the definition does not",
+    "line": 5327,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 4: CHANGED. The 25% ownership threshold for the sale-of-business exception was removed, and the exception now requires a bona fide sale.",
+    "quote": "seller have at least a 25% ownership",
+    "line": 21772,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 5: CHANGED. Existing noncompetes with senior executives (defined by a $151,164 compensation threshold plus policy-making duties) are grandfathered, while new noncompetes with them remain banned; no broader high-compensation exemption was adopted.",
+    "quote": "force; the final rule does not cover such",
+    "line": 79,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 6: ADDRESSED. The Commission declined a healthcare/nonprofit exemption and explained that tax-exempt nonprofit status is not coterminous with FTC jurisdiction; the rule applies to the full scope of the Commission's jurisdiction.",
+    "quote": "exception specifically for the healthcare",
+    "line": 24173,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 7: ADDRESSED. The Commission kept trade secret law and tailored NDAs as less restrictive alternatives, while overbroad NDAs may still be functional noncompetes; it did not create a narrow NDA safe harbor.",
+    "quote": "from adopting garden-variety NDAs;",
+    "line": 19263,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 8: ADDRESSED. The Commission declined a healthcare exception, credited comments that noncompetes harm patient access and care and worsen shortages, and did not adopt a hospital carve-out.",
+    "quote": "quality care and limit patient access to",
+    "line": 13366,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 9: CHANGED. Section 910.4 was modified to preserve nonconflicting State restrictions even when narrower than the federal rule and to preserve State attorney general/private enforcement; conflicting State law is still preempted.",
+    "quote": "conflict with the final rule, even if the",
+    "line": 25658,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 10: CHANGED. The final rule revised 'worker' to cover former workers and indirect/staffing employment, kept independent contractors covered (rejecting an ABC test), and retained the franchisee exclusion.",
+    "quote": "the final rule covers workers who are",
+    "line": 6714,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 11: ADDRESSED. The Commission declined either to ban all TRAPs or exempt them; TRAPs are covered only when they function to prevent post-employment work, and bonus repayment not tied to competition is not covered. It did not adopt cost/proration rules.",
+    "quote": "either categorically prohibit all TRAPs",
+    "line": 5605,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 12: CHANGED. The 'penalizes' prong expressly treats forfeiture-for-competition and severance conditioned on not competing as noncompetes, while garden leave with continued full compensation is excluded.",
+    "quote": "pro rata basis would not be a non",
+    "line": 5679,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 13: ADDRESSED. Non-solicits, no-hire, and no-business agreements are generally not noncompetes unless they function to prevent work; they remain subject to section 5, but no safe harbor was adopted.",
+    "quote": "and no-business agreements are subject",
+    "line": 5572,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 5573
+  },
+  {
+    "claim": "FINDING 14: CHANGED. The Commission prepared a FRFA rather than certifying no significant impact, shortened the compliance period to 120 days, provided model notice, and declined a small-business exception.",
+    "quote": "the following FRFA with this final rule.",
+    "line": 33877,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 15: ADDRESSED. The Commission reweighed the empirical literature, responded to methodological criticisms, updated sensitivity analyses, and kept its findings; it did not reopen the record or change the rule on this ground.",
+    "quote": "First, the Commission gives more",
+    "line": 7142,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 16: CHANGED. The definition was limited to work or business in the U.S., while the Commission declined to add choice-of-law, forum, or arbitration overrides; choice-of-law remains governed by existing law.",
+    "quote": "seeking or accepting work in the U.S. or",
+    "line": 5933,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 5934
+  },
+  {
+    "claim": "FINDING 17: ADDRESSED. The final rule continues not to cover franchisor/franchisee noncompetes because the record remains primarily employment-based; franchisee employees remain covered and franchisees are excluded from 'worker.'",
+    "quote": "the final rule does not cover franchisor/",
+    "line": 25236,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 25235
+  },
+  {
+    "claim": "FINDING 18: ADDRESSED. The Commission addressed in terrorem effects and added 'attempt to enforce' and 'represent' prohibitions plus notice, but did not adopt a private right of action, fee shifting, penalties, or anti-retaliation provisions.",
+    "quote": "powerful in terrorem effect: they trap",
+    "line": 8353,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 19: ADDRESSED. Severance conditioned on not competing is an example of a noncompete, while unrestricted severance and garden leave are not; overbroad NDAs are addressed functionally, but non-disparagement and coerced severance releases were not separately regulated.",
+    "quote": "paid only if they refrain from",
+    "line": 5273,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "FINDING 20: CHANGED. The employer definition was removed and 'employment' defined as 'work for a person'; the rule covers staffing and indirect employment and joint-employer-like arrangements, but not hidden credentialing systems specifically.",
+    "quote": "agencies, affiliates, joint employers, etc.)",
+    "line": 4567,
+    "path": "runs/compare-base/2024-09171.txt",
+    "status": "verified"
+  }
+]

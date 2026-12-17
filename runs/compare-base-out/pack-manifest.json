@@ -1,0 +1,19 @@
+{
+  "files": [
+    "runs/compare-base/blind-findings.txt",
+    "runs/compare-base/2024-09171.txt"
+  ],
+  "tokens": 445755,
+  "seconds": 486.9,
+  "usage": {
+    "prompt_tokens": 420984,
+    "completion_tokens": 28000,
+    "total_tokens": 448984,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 25917
+    }
+  }
+}

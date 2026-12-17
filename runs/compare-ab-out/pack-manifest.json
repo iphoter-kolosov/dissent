@@ -1,0 +1,20 @@
+{
+  "files": [
+    "runs/compare-ab/list-A.txt",
+    "runs/compare-ab/list-B.txt",
+    "runs/compare-ab/2024-09171.txt"
+  ],
+  "tokens": 451564,
+  "seconds": 454.2,
+  "usage": {
+    "prompt_tokens": 425530,
+    "completion_tokens": 33990,
+    "total_tokens": 459520,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 32502
+    }
+  }
+}

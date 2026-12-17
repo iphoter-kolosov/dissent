@@ -1,0 +1,147 @@
+[
+  {
+    "claim": "Finding 1 [ADDRESSED]: Final rule did not create a nonprofit-hospital carve-out or a total healthcare exemption; it clarified that tax-exempt nonprofit status is not coterminous with FTC jurisdiction and that entities claiming it may still be covered, while declining to exempt healthcare. No change to proposed coverage.",
+    "quote": "exempt nonprofit status may in fact fall",
+    "line": 24629,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 24630
+  },
+  {
+    "claim": "Finding 2 [CHANGED]: Final rule removed the separate de facto noncompete paragraph and recast the definition around 'prohibits,' 'penalizes,' or 'functions to prevent,' covering workplace policies and oral terms; it declined to adopt a closed list or expand to all functional equivalents.",
+    "quote": "functional definition. In the final rule,",
+    "line": 5751,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 3 [CHANGED]: Final rule eliminated the proposed rescission requirement and 'maintain' prohibition; existing noncompetes for non-senior executives cannot be enforced after the effective date, notice is required by the effective date, existing senior-executive noncompetes are excluded, and an existing-cause-of-action exception was added.",
+    "quote": "The Commission has eliminated the",
+    "line": 21168,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 4 [CHANGED]: Final rule removed the 25% ownership threshold from the sale-of-business exception and instead requires a bona fide sale; it declined lower percentage or dollar thresholds.",
+    "quote": "§ 910.3(a) so that it no longer includes",
+    "line": 22039,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 5 [ADDRESSED]: Final rule retained the franchisee exclusion and does not cover franchisor/franchisee noncompetes; it noted employees of franchisees/franchisors are covered and left such agreements to State and antitrust law.",
+    "quote": "the final rule does not cover franchisor/",
+    "line": 25236,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 25235
+  },
+  {
+    "claim": "Finding 6 [CHANGED]: Final rule narrowed preemption to preserve State attorney-general and private rights of action under nonconflicting State law; it did not create a private right under the FTC Act and instead relies on FTC/State enforcement.",
+    "quote": "authority and the existence of private",
+    "line": 25731,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 7 [CHANGED]: Final rule grandfathers existing noncompetes only for 'senior executives' (defined as $151,164+ and a policy-making position) but still bans new senior-executive noncompetes; it declined broader high-earner exemptions.",
+    "quote": "remain in force; the final rule does not",
+    "line": 6369,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 6368
+  },
+  {
+    "claim": "Finding 8 [ADDRESSED]: Final rule declined a healthcare or physician exemption and applies to physicians to the full extent of FTC jurisdiction; it cited evidence that noncompetes increase healthcare costs and suppress clinician earnings.",
+    "quote": "that non-competes increase healthcare",
+    "line": 24183,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 9 [CHANGED]: Final rule declined to categorically ban or exempt TRAPs; it removed the express TRAP de facto example and instead treats TRAPs as covered only when they function as noncompetes, while noting bonus repayment not tied to competition is not covered.",
+    "quote": "either categorically prohibit all TRAPs",
+    "line": 5605,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 10 [CHANGED]: Final rule revised the definition to include terms that 'penalize' workers and clarified that NDAs, non-solicits, and TRAPs are not categorically banned but may be functional noncompetes; forfeiture-for-competition can be covered, and no-hire/no-business terms remain case-by-case under section 5.",
+    "quote": "categorically prohibit other types of",
+    "line": 5328,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 5329
+  },
+  {
+    "claim": "Finding 11 [ADDRESSED]: Final rule declined to add choice-of-law or forum-selection restrictions; it left those issues to existing State/Federal conflict-of-laws law and limited the rule's geographic reach to work or business in the U.S.",
+    "quote": "Commission declines to add any",
+    "line": 6073,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 12 [CHANGED]: Final rule modified § 910.4 to clarify it does not preempt nonconflicting State laws (including narrower State bans) and preserves State AG/private enforcement; it still preempts State laws that permit conduct prohibited by the rule or conflict with notice.",
+    "quote": "has modified the final rule’s preemption",
+    "line": 25642,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 13 [CHANGED]: Final rule shortened the compliance/effective period from 180 to 120 days, required notice by the effective date rather than 45 days after rescission, eliminated rescission, provided model notice and multiple delivery methods, and updated cost estimates and sensitivity analyses.",
+    "quote": "effective date of 120 days after",
+    "line": 26142,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 14 [CHANGED]: Final rule eliminated rescission and excluded existing senior-executive noncompetes, reducing the consideration-clawback problem; it declined a general exception for paid noncompetes and did not order repayment or renegotiation.",
+    "quote": "exclude existing non-competes with",
+    "line": 16217,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 15 [ADDRESSED]: Final rule declined to exclude bank holding companies, subsidiaries, or affiliates of regulated banks that are within FTC jurisdiction; banks outside FTC jurisdiction remain outside, and no bank-specific exemption was added.",
+    "quote": "exclude bank holding companies,",
+    "line": 24101,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 16 [ADDRESSED]: Final rule kept the finding that trade secret law, NDAs, patent/invention-assignment agreements, fixed-duration contracts, and competition on merits are less restrictive alternatives; it extensively responded to comments but did not strengthen trade-secret remedies before banning noncompetes.",
+    "quote": "burden competition to a less significant",
+    "line": 11793,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "moved",
+    "cited_line": 18886
+  },
+  {
+    "claim": "Finding 17 [ADDRESSED]: Final rule prepared a Final Regulatory Flexibility Analysis, updated cost estimates, and considered SBA Advocacy comments, but declined a small-business exception or different requirements for small entities.",
+    "quote": "for small entities or different regulatory",
+    "line": 36082,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 18 [CHANGED]: Final rule clarified that fully paid garden leave and severance with no post-employment restrictions are not noncompetes, that forfeiture-for-competition may be covered as a 'penalty,' and declined to adopt a general compensation exception for noncompetes.",
+    "quote": "pro rata basis would not be a non-",
+    "line": 5679,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "not_found"
+  },
+  {
+    "claim": "Finding 19 [CHANGED]: Final rule revised 'worker' to include former workers, remove 'for an employer,' and cover workers regardless of title/status or indirect hiring; it retained independent contractors and the franchisee exclusion.",
+    "quote": "‘‘worker’’ in three ways to clarify that",
+    "line": 6695,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  },
+  {
+    "claim": "Finding 20 [ADDRESSED]: Final rule did not expressly ban no-poach/no-hire agreements; it stated no-hire and no-business agreements remain subject to section 5 case-by-case, and that non-solicits are generally not noncompetes unless functional.",
+    "quote": "to section 5’s prohibition of unfair",
+    "line": 5573,
+    "path": "runs/compare/2024-09171.txt",
+    "status": "verified"
+  }
+]

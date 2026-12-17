@@ -1,0 +1,6 @@
+Two documents: blind-findings.txt (20 findings produced BLIND, from public comments only, before seeing the final rule) and 2024-09171.txt (the FTC final non-compete rule, May 2024, with its preamble).
+
+Task: grade the blind findings against what the FTC actually did.
+For EACH finding 1-20 give: verdict = CHANGED (the final rule changed the proposal on this exact issue), ADDRESSED (FTC discussed it in the preamble and explained why it kept/rejected it), or MISSED (final rule does not discuss it); the concrete change (e.g., "existing noncompetes of senior executives grandfathered", "sale-of-business 25% threshold removed"); and 1-2 verbatim quotes from 2024-09171.txt with line numbers.
+Then list the 10 most important changes the final rule made relative to the proposed rule, and for each say which blind finding (number) anticipated it, or NONE.
+End with counts: how many of the 10 key changes were anticipated, and how many findings were CHANGED / ADDRESSED / MISSED.

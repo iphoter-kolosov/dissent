@@ -1,0 +1,10 @@
+You are reading ALL public comments submitted to the U.S. FTC on its January 2023 proposed rule banning non-compete clauses (docket FTC-2023-0007), plus the proposed rule itself. Read the whole corpus as one body of evidence.
+
+Find the consequences, conflicts, carve-outs and unresolved questions that the PROPOSED RULE did not address or got wrong, and that only become visible when many separate comments are read together. For each finding:
+1. Title (one line) and the concrete consequence or gap.
+2. Which industries/actors raised it and how many distinct comments support it (count them).
+3. Where commenters contradict each other on it.
+4. What change to the rule it implies (e.g., exemption, threshold, definition, transition period, preemption).
+5. 2-4 verbatim quotes, each with the exact file name it comes from.
+
+Rank by how much the issue would matter to the final rule. Give 15-25 findings. Also list 5 cross-cutting patterns (issues that appear only as a pattern across many comments, not in any single one). Do not use any knowledge of what the FTC finally decided; rely only on the corpus.
