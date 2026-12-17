@@ -1,0 +1,64 @@
+{
+  "proposal": {
+    "data": {
+      "id": "FTC-2023-0007-0001",
+      "type": "documents",
+      "attributes": {
+        "docketId": "FTC-2023-0007", "objectId": "fixture-object",
+        "postedDate": "2023-01-19T05:00:00Z", "documentType": "Proposed Rule",
+        "fileFormats": [{"format": "pdf", "fileUrl": "https://downloads.regulations.gov/FTC-2023-0007-0001/content.pdf"}]
+      }
+    }
+  },
+  "index": {
+    "data": [
+      {"type": "comments", "id": "FTC-2023-0007-0003", "attributes": {"title": "Comment from anonymous"}},
+      {"type": "comments", "id": "FTC-2023-0007-0002", "attributes": {"title": "Comment from anonymous"}},
+      {"type": "comments", "id": "FTC-2023-0007-0005", "attributes": {"title": "Comment from anonymous"}},
+      {"type": "comments", "id": "FTC-2023-0007-0004", "attributes": {"title": "Comment from Test Association"}}
+    ],
+    "meta": {"totalElements": 4}
+  },
+  "details": [
+    {
+      "data": {
+        "id": "FTC-2023-0007-0004", "type": "comments",
+        "attributes": {
+          "docketId": "FTC-2023-0007", "documentType": "Public Submission",
+          "organization": "Test Association", "firstName": "Jo", "lastName": "Test",
+          "postedDate": "2023-04-04T04:00:00Z", "comment": "Résumé of the proposal."
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FTC-2023-0007-0005", "type": "comments",
+        "attributes": {
+          "docketId": "FTC-2023-0007", "organization": "  ", "comment": "Too short.",
+          "postedDate": "2023-04-05T04:00:00Z"
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FTC-2023-0007-0003", "type": "comments",
+        "attributes": {
+          "docketId": "FTC-2023-0007", "postedDate": "2023-04-03T04:00:00Z",
+          "organization": null, "comment": "See attached."
+        },
+        "relationships": {"attachments": {"data": [{"type": "attachments", "id": "one"}]}}
+      },
+      "included": [
+        {"type": "attachments", "id": "one",
+         "attributes": {"fileFormats": [
+           {"format": "docx", "fileUrl": "https://downloads.regulations.gov/FTC-2023-0007-0003/attachment_1.docx"},
+           {"format": "pdf", "fileUrl": "https://downloads.regulations.gov/FTC-2023-0007-0003/attachment_1.pdf"}
+         ]}},
+        {"type": "attachments", "id": "two",
+         "attributes": {"fileFormats": [
+           {"format": "pdf", "fileUrl": "https://downloads.regulations.gov/FTC-2023-0007-0003/attachment_2.pdf"}
+         ]}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+  <w:body>
+    <w:p><w:r><w:t>First</w:t><w:tab/><w:t>point</w:t></w:r></w:p>
+    <w:tbl><w:tr><w:tc><w:p><w:r><w:t>Table</w:t></w:r><w:r><w:t> cell</w:t></w:r></w:p></w:tc></w:tr></w:tbl>
+  </w:body>
+</w:document>
